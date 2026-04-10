@@ -8,4 +8,4 @@ Best,
 Manel Serrano 
 
 
-mail: manel.serranoi@ub.edu
+mail: manel.serranoi@ub.edu 
